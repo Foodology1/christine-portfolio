@@ -1,5 +1,5 @@
 {
-  "buildCommand": "python3 -m zipfile -e 'Christine Portfolio Website.zip' out",
+  "buildCommand": "python3 -m zipfile -e 'Christine Portfolio Website.zip' out && cp index.html out/christine-portfolio/index.html",
   "outputDirectory": "out/christine-portfolio",
   "installCommand": "echo no install"
 }
