@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christine Miroddi Yoder | Portfolio</title>
+<meta name="description" content="Clinician and practice founder who rebuilds business and clinical systems with AI. Before-and-after case studies with demo videos.">
+<meta property="og:title" content="Christine Miroddi Yoder | Portfolio">
+<meta property="og:description" content="Before-and-after case studies with demo videos: a finance app that replaced QuickBooks, an evaluation report app that cut reports from 5+ hours to under 1, and more.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://christine-miroddi-yoder.vercel.app/finance-demo-poster.jpg">
+<meta property="og:url" content="https://christine-miroddi-yoder.vercel.app/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10171b);--ink:light-dark(#141414,#eef1f2);--soft:light-dark(#545b60,#a8b3b8);--line:light-dark(#dfe5e8,#2a363c);--panel:light-dark(#eef3f5,#18232a);--slate:light-dark(#2e6f8e,#6fb3d2);--red:light-dark(#c8102e,#ff6b6b);--app:light-dark(#ffffff,#1d2a31)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;letter-spacing:-.015em;line-height:1.1;margin:0;font-weight:700}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;margin-bottom:16px}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;border-bottom:2px solid var(--ink);padding-bottom:28px}
+h1{font-size:clamp(36px,5vw,54px)}
+.role{font-size:18px;color:var(--soft);margin:14px 0 0;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;font-size:15px}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn.s{border:1px solid var(--line)}
+.btn:hover{opacity:.88}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.stat{padding:12px 14px 12px 0;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:"Source Serif 4",serif;font-size:clamp(28px,3vw,36px);line-height:1;white-space:nowrap}
+.stat span{font-size:13.5px;color:var(--soft);display:block;margin-top:6px;line-height:1.35}
+.feature{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-top:32px;align-items:start}
+.app{background:var(--panel);border-radius:14px;padding:14px}
+.demo{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#16332f}
+.sample{font-size:13px;color:var(--soft);margin:10px 2px 0}
+.story h2{font-size:clamp(26px,2.8vw,34px)}
+.journey{list-style:none;margin:18px 0;padding:0;display:grid;gap:0}
+.journey li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.journey li>b{font-family:"Source Serif 4",serif;font-size:24px;color:var(--red);line-height:1}
+.journey strong{display:block}
+.journey span{font-size:15px;color:var(--soft)}
+.does{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.does li{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--panel)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;border-top:2px solid var(--ink);padding-top:28px}
+.intro h2{font-size:clamp(28px,3.2vw,38px)}
+.intro p{margin:0;max-width:62ch;color:var(--soft)}
+.cases{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.case{border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.case:last-child:nth-child(odd){grid-column:1/-1}
+.case h3{font-size:clamp(21px,2.1vw,25px)}
+.impact{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.impact span{font-size:12.5px;font-weight:700;color:var(--red);border:1px solid currentColor;border-radius:99px;padding:1px 9px}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:12px}
+.ba div{border-radius:8px;padding:12px 14px;background:var(--panel)}
+.ba div+div{background:transparent;border:1px solid var(--slate)}
+.ba h4{margin:0 0 4px;font-size:13px;color:var(--soft)}
+.ba div+div h4{color:var(--slate)}
+.ba p{margin:0;font-size:15px}
+.how{font-size:14.5px;color:var(--soft);margin:12px 0 0}
+.how b{color:var(--ink)}
+.links{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:600}
+.links a{color:var(--slate)}
+.principles{background:var(--panel)}
+.principles h2{font-size:clamp(26px,3vw,34px)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 30px;margin-top:22px}
+.pgrid h3{font-size:19px;border-top:2px solid var(--ink);padding-top:10px}
+.pgrid p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;border-top:2px solid var(--ink);padding-top:24px}
+footer h2{font-size:clamp(24px,3vw,32px)}
+.result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:0 0 16px}
+.result div{padding:10px 12px;border-radius:8px;background:var(--panel)}
+.result div+div{background:transparent;border:1px solid var(--red)}
+.result b{display:block;font-family:"Source Serif 4",serif;font-size:22px}
+.result div+div b{color:var(--red)}
+.result span{font-size:13.5px;color:var(--soft)}
+.save{margin:0 0 16px;font-size:14.5px;color:var(--soft)}
+.save b{display:block;font-family:"Source Serif 4",serif;font-size:22px;color:var(--red)}
+.video{display:flex;gap:12px;align-items:center;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 14px;min-height:56px}
+.video:hover{border-color:var(--red)}
+.play{flex:none;width:38px;height:38px;border-radius:50%;background:var(--red);position:relative}
+.play::after{content:"";position:absolute;left:15px;top:11px;border-left:12px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.video b{display:block}
+.video small{display:block;font-size:13px;color:var(--soft)}
+.also{margin-top:36px;border-top:2px solid var(--ink);padding-top:20px}
+.also h3{font-size:24px}
+.also ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.also li{border-top:1px solid var(--line);padding:11px 0}
+.also b{display:block}
+.also b a{color:var(--slate)}
+.also span{font-size:14.5px;color:var(--soft)}
+@media(max-width:640px){.also ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){.top,.feature,.intro{grid-template-columns:minmax(0,1fr)}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cases,.pgrid,.ba{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.app{padding:8px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <span class="tab">Portfolio</span>
+    <h1>Christine Miroddi Yoder, MA, SLP</h1>
+    <p class="role">Clinician and practice founder who rebuilds the systems a business runs on. I find what’s slow, costly or inconsistent, then design and build something better with AI.</p>
+    <div class="cta">
+     <a class="btn p" href="#work">See the work</a>
+     <a class="btn s" href="https://www.linkedin.com/in/christine-miroddi-yoder-ma-slp-clse-tssld-6337b7205/">LinkedIn</a>
+    </div>
+   </div>
+   <div class="stats">
+    <div class="stat"><b>12 yrs</b><span>building clinical software</span></div>
+    <div class="stat"><b>10+</b><span>therapists hired and mentored</span></div>
+    <div class="stat"><b>7+ yrs</b><span>managing clinical teams</span></div>
+    <div class="stat"><b>$65K+</b><span>in digital product sales</span></div>
+    <div class="stat"><b>5 hrs → 1</b><span>per evaluation report, with my report app</span></div>
+    <div class="stat"><b>~$3,900</b><span>a year in bookkeeping and software replaced by my finance app</span></div>
+   </div>
+  </div>
+
+  <div class="feature">
+   <div class="app">
+    <video class="demo" src="finance-demo.mp4" poster="finance-demo-poster.jpg" controls muted playsinline preload="metadata" aria-label="48-second demo of the finance app"></video>
+    <p class="sample">The real app, shown with a made-up practice and sample numbers. 48 seconds, no sound.</p>
+   </div>
+
+   <div class="story">
+    <span class="tab">Featured</span>
+    <h2>From a spreadsheet to a product to the app that runs my practice’s finances</h2>
+    <ol class="journey">
+     <li><b>1</b><div><strong>Spreadsheet</strong><span>I learned my numbers the hard way, at one point paying clinicians more than the practice brought in. So I built a workbook to track them.</span></div></li>
+     <li><b>2</b><div><strong>Passive-income product</strong><span>I turned it into a 21-tab financial planner and sell it to other therapy practices.</span></div></li>
+     <li><b>3</b><div><strong>Custom app</strong><span>Then I rebuilt it as my own app. It does everything QuickBooks did for me, plus the full financial picture.</span></div></li>
+    </ol>
+    <a class="video" href="https://youtu.be/vS-eV3w2HWI"><span class="play" aria-hidden="true"></span><span><b>Watch the planner demo</b><small>About 1 minute · the product in step 2, with a made-up practice</small></span></a>
+    <div class="result"><div><b>A month behind</b><span>before: books waited on the bookkeeper</span></div><div><b>Every week</b><span>now: books done in minutes, by me</span></div></div>
+    <p class="save"><b>About $3,900 a year saved</b>No outside bookkeeper ($240 a month) and no QuickBooks subscription (about $85 a month). And because the numbers are current every week, decisions about pay, hiring and spending are made on this week’s numbers instead of last month’s.</p>
+    <ul class="does">
+     <li>AI sorts statements and learns my rules</li><li>Payroll matching</li><li>13-week cash forecast</li><li>Bills calendar</li><li>Clinician capacity</li><li>Program profit scenarios</li><li>Debt payoff plans</li><li>Subscription audit</li><li>Trends from bookkeeper reports</li><li>Ask questions, get reports</li><li>Weekly and monthly reminders</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+ <section class="band" id="work">
+  <div class="wrap">
+   <div class="intro">
+    <h2>I build to solve problems I see, more efficiently and for less money.</h2>
+    <p>Five systems I rebuilt, each with what we did before, what replaced it, what it changed, and the judgment call that made it work.</p>
+   </div>
+   <div class="cases" id="cases"></div>
+   <div class="also">
+    <h3>Also built</h3>
+    <ul>
+     <li><b>Infant intake that flags missed milestones</b><span>Works out adjusted age and flags anything past due before the first visit.</span></li>
+     <li><b>Built-in outcome tracking</b><span>Automatic check-ins at enrollment and session 8, so every family has a before and after.</span></li>
+     <li><b>Nonprofit platform prototype</b><span>Family applications, provider portal, vetted directory and admin dashboard, all connected.</span></li>
+     <li><b><a href="https://foodology-nutrition-tool.vercel.app/gap-finder">Free nutrition gap tool</a></b><span>Internal tool made safe for the public, with rules that stop false alarms.</span></li>
+     <li><b>Weekly marketing, drafted for me</b><span>Outreach, follow-ups, blog drafts and pins; nothing goes out without my review.</span></li>
+     <li><b>Analytics clean-up</b><span>Fixed double-counting and missing leads, and merged two accounts into one.</span></li>
+     <li><b>Course drop-off fix</b><span>Used completion data to find where parents stalled, then fixed the lesson and emails.</span></li>
+     <li><b>Team workflow adoption</b><span>A new documentation template and training took recurring errors to zero.</span></li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section class="band principles">
+  <div class="wrap">
+   <h2>How I work with AI</h2>
+   <div class="pgrid">
+    <div><h3>Start from the real workflow</h3><p>I map what clinicians, parents and staff actually do before building, and design from what they tell me.</p></div>
+    <div><h3>A person approves what goes out</h3><p>Automations draft emails, posts and follow-ups. Nothing is sent or published until it’s reviewed.</p></div>
+    <div><h3>Protect health information</h3><p>Staff alerts carry no health details, intake data stays in HIPAA-covered tools, and keys stay on the server.</p></div>
+    <div><h3>Stop confident wrong answers</h3><p>I write rules that keep AI tools from over-flagging problems or giving away advice that needs a clinician.</p></div>
+    <div><h3>Measure, then fix</h3><p>Before-and-after data and clean analytics show whether a change actually worked.</p></div>
+    <div><h3>Weigh value against effort</h3><p>A habit from scoping software with developers: find the simpler path to the same result.</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div><h2>Let’s talk.</h2><p style="margin:8px 0 0;color:var(--soft)">Remote · Eastern Time · Long Island, New York</p></div>
+  <a class="btn p" href="https://www.linkedin.com/in/christine-miroddi-yoder-ma-slp-clse-tssld-6337b7205/">Message me on LinkedIn</a>
+ </div>
+</footer>
+<script>
+{
+const C=[{"h":"Evaluation report app","v":"eval-demo.mp4","po":"eval-demo-poster.jpg","i":["5+ hrs → under 1 hr","Consistent across therapists"],"b":"Each family’s evaluation report took 5+ hours between the treating therapist and me: pulling results from six sources, copying charts in, analyzing the data and writing recommendations.","a":"An app that brings together the oral motor assessment, sensory profile, food inventory, parent questionnaire and two lab reports, builds the charts, and drafts the analysis and recommendations for us to review.","r":"Reports now take under an hour, about 80% less time per family. Every therapist’s report follows the same structure and covers the same areas, so families get the same quality no matter who treats them.","c":"I standardized the sections that were the same for every child, so clinician time goes only to what is unique about that child."},
+{"h":"Lead intake and follow-up, rebuilt end to end","i":["0 → 5 leads in week one","$1,000+/yr cut"],"b":"Website inquiries had dried up after a redesign. Quiz and form leads ran through two paid tools, and every family got the same generic follow-up.","a":"An intake system we own. Families are sorted by level of need, each group gets matched follow-up emails, and families who need us most can request a call that alerts staff.","r":"Website inquiries went from 0 to 5 in the first week after the fix, and we cancelled two subscriptions. Rebuilding it also exposed a scoring error that told our most flexible eaters they were the most fearful.","c":"I kept quiz questions that don’t affect the score, because how a parent is feeling tells us how to talk to that family."},
+{"h":"Formula Fit Finder: a free tool that warms up new families","i":["Lead magnet","Safety first","Path to paid care"],"b":"Parents of fussy, formula-fed babies switched formulas over and over based on guesswork, and many never found out that feeding therapy could help.","a":"A free tool where parents paste the labels of every formula they’ve tried. It finds the ingredients shared by the ones that didn’t work, screens for red-flag symptoms before anything else, and builds questions to bring to the pediatrician.","r":"Parents get a checklist by email, which adds them to our CRM as warm leads. From there the results and follow-up point families to our paid products and 1:1 feeding support when the pattern suggests the problem is how baby feeds, not the formula.","c":"The tool sends families to their pediatrician before any formula change, and to us only when feeding therapy could help. It earns trust instead of pushing a sale.","l":[["Try it","https://foodologyfeedingtherapy.com/formula-fit-finder/"]]},
+{"h":"Self-scoring clinical assessments","i":["Time saver","Consistent care","Passive income"],"b":"Therapists scored evaluations by hand and wrote results from scratch, and what got assessed could vary from clinician to clinician.","a":"Two standardized assessments (oral motor, and infant feeding from birth to 36 months) that total their own scores and write the clinical summary.","r":"Every therapist assesses the same things the same way, the write-up is done for them, and both now sell to other clinicians.","c":"I wrote every item and designed them for trained clinicians only. The tools handle scoring and write-up, not clinical judgment.","l":[["▶ Watch it score itself","https://youtu.be/JYnYkDZmXMc"],["Oral motor assessment","https://foodologyfeeding.mykajabi.com/offers/N3HUoToH/checkout"],["Infant assessment","https://foodologyfeeding.mykajabi.com/offers/zFf6Lmwa/checkout"]]},
+{"h":"C.A.S.E.: clinical evaluation software, built and rebuilt","i":["Shipped in 2014","AI rebuild"],"b":"Clinicians rebuilt the same evaluation report night after night. I was one of them.","a":"An app that takes a clinician from case history to a finished, editable report: 10 test sections, 208 scripted items and one-tap scoring. I later rebuilt it from scratch with AI.","r":"Relaunched as a product I fully own, with no development firm to pay.","c":"Working with an outside firm, I weighed every hour estimate against clinical value and often found a simpler path to the same result.","l":[["See C.A.S.E.","https://foodologyfeeding.mykajabi.com/offers/dLGRFkGe/checkout"]]}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("cases").innerHTML=C.map(c=>'<article class="case"><h3>'+esc(c.h)+'</h3><div class="impact">'+c.i.map(x=>'<span>'+esc(x)+'</span>').join("")+'</div>'+
+ (c.v?'<video class="demo" style="margin:14px 0 4px" src="'+esc(c.v)+'" poster="'+esc(c.po)+'" controls muted playsinline preload="metadata" aria-label="47-second demo of the evaluation report app"></video><p class="sample" style="margin-top:4px">The real app, shown with a made-up child and sample data. 47 seconds, no sound.</p>':"")+
+ '<div class="ba"><div><h4>Before</h4><p>'+esc(c.b)+'</p></div><div><h4>After</h4><p>'+esc(c.a)+'</p></div></div><p class="how"><b>Impact:</b> '+esc(c.r)+'</p><p class="how"><b>My call:</b> '+esc(c.c)+'</p>'+
+ (c.l?'<div class="links">'+c.l.map(([n,u])=>'<a href="'+esc(u)+'">'+esc(n)+' →</a>').join("")+'</div>':"")+'</article>').join("");
+}
+</script>
+</body>
+</html>
