@@ -25,6 +25,7 @@ jobs:
       - name: Unpack site files
         run: |
           unzip -o "Christine Portfolio Website.zip" -d site
+          cp index.html site/christine-portfolio/index.html
           sed -i 's#https://christine-miroddi-yoder.vercel.app/#https://foodology1.github.io/christine-portfolio/#g' site/christine-portfolio/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
