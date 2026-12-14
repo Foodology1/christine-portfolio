@@ -26,7 +26,7 @@ jobs:
         run: |
           unzip -o "Christine Portfolio Website.zip" -d site
           cp index.html site/christine-portfolio/index.html
-          cp hub-demo.mp4 hub-demo-poster.jpg site/christine-portfolio/ 2>/dev/null || true
+          for f in hub-demo*.mp4; do [ -f "$f" ] && cp "$f" site/christine-portfolio/hub-demo.mp4; done; for f in hub-demo*.jpg; do [ -f "$f" ] && cp "$f" site/christine-portfolio/hub-demo-poster.jpg; done; true
           sed -i 's#https://christine-miroddi-yoder.vercel.app/#https://foodology1.github.io/christine-portfolio/#g' site/christine-portfolio/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
