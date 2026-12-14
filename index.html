@@ -100,6 +100,7 @@ footer h2{font-size:clamp(24px,3vw,32px)}
 @media(max-width:640px){.also ul{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:960px){.top,.feature,.intro{grid-template-columns:minmax(0,1fr)}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cases,.pgrid,.ba{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.app{padding:8px}}
+.btn{cursor:pointer;border:0;font-family:inherit}.btn.s{background:transparent;color:var(--ink)}.contact{position:fixed;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:24px;box-shadow:0 20px 60px -20px rgba(0,0,0,.45)}.contact h3{font-size:26px;margin:0 0 6px}.contact p{margin:0;color:var(--soft)}.contact .em{font-weight:700;color:var(--ink);font-size:18px;word-break:break-all}.contact .x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--soft);min-width:44px;min-height:44px}
 </style>
 </head>
 <body>
@@ -112,7 +113,7 @@ footer h2{font-size:clamp(24px,3vw,32px)}
     <h1>Christine Miroddi Yoder, MA, SLP</h1>
     <p class="role">Clinician and practice founder who rebuilds the systems a business runs on. I find what’s slow, costly or inconsistent, then design and build something better with AI.</p>
     <div class="cta">
-     <a class="btn p" href="mailto:christine@foodologyfeeding.com?subject=Working%20together">Work with me</a>
+     <button type="button" class="btn p wwm">Work with me</button>
      <a class="btn s" href="#work">See the work</a>
      <a class="btn s" href="https://www.linkedin.com/in/christine-miroddi-yoder-ma-slp-clse-tssld-6337b7205/">LinkedIn</a>
     </div>
@@ -196,9 +197,10 @@ footer h2{font-size:clamp(24px,3vw,32px)}
 <footer class="band">
  <div class="wrap">
   <div><h2>Let’s work together.</h2><p style="margin:8px 0 0;color:var(--soft)">christine@foodologyfeeding.com · Remote · Eastern Time · Long Island, New York</p></div>
-  <div class="cta" style="margin-top:0"><a class="btn p" href="mailto:christine@foodologyfeeding.com?subject=Working%20together">Work with me</a><a class="btn s" href="https://www.linkedin.com/in/christine-miroddi-yoder-ma-slp-clse-tssld-6337b7205/">LinkedIn</a></div>
+  <div class="cta" style="margin-top:0"><button type="button" class="btn p wwm">Work with me</button><a class="btn s" href="https://www.linkedin.com/in/christine-miroddi-yoder-ma-slp-clse-tssld-6337b7205/">LinkedIn</a></div>
  </div>
 </footer>
+<div id="contact" class="contact" hidden><button type="button" class="x" aria-label="Close">×</button><h3>Let’s work together</h3><p>Email me at</p><p class="em">christine@foodologyfeeding.com</p><div class="cta" style="margin-top:12px"><button type="button" class="btn p" id="copyEm">Copy email</button><a class="btn s" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;to=christine@foodologyfeeding.com&amp;su=Working%20together">Open in Gmail</a><a class="btn s" href="mailto:christine@foodologyfeeding.com?subject=Working%20together">Open email app</a></div></div>
 <script>
 {
 const C=[{"h":"Evaluation report app","v":"eval-demo.mp4","po":"eval-demo-poster.jpg","i":["5+ hrs → under 1 hr","Consistent across therapists"],"b":"Each family’s evaluation report took 5+ hours between the treating therapist and me: pulling results from six sources, copying charts in, analyzing the data and writing recommendations.","a":"An app that brings together the oral motor assessment, sensory profile, food inventory, parent questionnaire and two lab reports, builds the charts, and drafts the analysis and recommendations for us to review.","r":"Reports now take under an hour, about 80% less time per family. Every therapist’s report follows the same structure and covers the same areas, so families get the same quality no matter who treats them.","c":"I standardized the sections that were the same for every child, so clinician time goes only to what is unique about that child."},
@@ -213,6 +215,9 @@ document.getElementById("cases").innerHTML=C.map(c=>'<article class="case"><h3>'
  '<div class="ba"><div><h4>Before</h4><p>'+esc(c.b)+'</p></div><div><h4>After</h4><p>'+esc(c.a)+'</p></div></div><p class="how"><b>Impact:</b> '+esc(c.r)+'</p><p class="how"><b>My call:</b> '+esc(c.c)+'</p>'+
  (c.l?'<div class="links">'+c.l.map(([n,u])=>'<a href="'+esc(u)+'">'+esc(n)+' →</a>').join("")+'</div>':"")+'</article>').join("");
 }
+</script>
+<script>
+{const p=document.getElementById("contact"),c=document.getElementById("copyEm");document.querySelectorAll(".wwm").forEach(b=>b.addEventListener("click",()=>{p.hidden=false;c.textContent="Copy email";c.focus()}));p.querySelector(".x").addEventListener("click",()=>{p.hidden=true});document.addEventListener("keydown",e=>{if(e.key==="Escape")p.hidden=true});c.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("christine@foodologyfeeding.com");c.textContent="Copied!"}catch(e){const r=document.createRange();r.selectNodeContents(p.querySelector(".em"));const s=getSelection();s.removeAllRanges();s.addRange(r);c.textContent="Selected, press Copy"}})}
 </script>
 </body>
 </html>
