@@ -1,5 +1,5 @@
 {
-  "buildCommand": "python3 -m zipfile -e 'Christine Portfolio Website.zip' out && cp index.html out/christine-portfolio/index.html && for f in hub-demo*.mp4; do [ -f \"$f\" ] && cp \"$f\" out/christine-portfolio/hub-demo.mp4; done; for f in hub-demo*.jpg; do [ -f \"$f\" ] && cp \"$f\" out/christine-portfolio/hub-demo-poster.jpg; done; true",
+  "buildCommand": "sh build.sh",
   "outputDirectory": "out/christine-portfolio",
   "installCommand": "echo no install"
 }
