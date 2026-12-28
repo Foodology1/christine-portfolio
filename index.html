@@ -101,6 +101,18 @@ footer h2{font-size:clamp(24px,3vw,32px)}
 @media(max-width:960px){.top,.feature,.intro{grid-template-columns:minmax(0,1fr)}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cases,.pgrid,.ba{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.app{padding:8px}}
 .btn{cursor:pointer;border:0;font-family:inherit}.btn.s{background:transparent;color:var(--ink)}.contact{position:fixed;z-index:20;left:50%;top:50%;transform:translate(-50%,-50%);width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:24px;box-shadow:0 20px 60px -20px rgba(0,0,0,.45)}.contact h3{font-size:26px;margin:0 0 6px}.contact p{margin:0;color:var(--soft)}.contact .em{font-weight:700;color:var(--ink);font-size:18px;word-break:break-all}.contact .x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--soft);min-width:44px;min-height:44px}
+.aboutme .wrap{border-top:2px solid var(--ink);padding-top:28px}
+.aboutme h2{font-size:clamp(28px,3.2vw,38px)}
+.gap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 0;padding:0;list-style:none}
+.gap li{border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.gap b{display:block;font-family:"Source Serif 4",serif;font-size:20px;margin-bottom:4px}
+.gap span{color:var(--soft);font-size:15px}
+.meet{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(18px,4vw,56px);align-items:start;margin-top:22px;background:var(--panel);border-radius:12px;padding:22px}
+.meet h3{font-size:clamp(24px,2.6vw,30px);color:var(--red)}
+.meet p{margin:0 0 12px;max-width:62ch}
+.meet ul{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.meet ul li{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+@media (max-width:760px){.gap,.meet{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -157,6 +169,25 @@ footer h2{font-size:clamp(24px,3vw,32px)}
 </header>
 
 <main>
+ <section class="band aboutme" id="about">
+  <div class="wrap">
+   <h2>About me</h2>
+   <ul class="gap">
+    <li><b>People who can code</b><span>know how to build, but not which problems clinicians actually need solved.</span></li>
+    <li><b>Clinicians</b><span>know those problems, but not how to build the solutions.</span></li>
+    <li><b>Entrepreneurs</b><span>know how to sell a product, but don’t have the clinical depth to make it meaningful.</span></li>
+   </ul>
+   <div class="meet">
+    <h3>I work where all three meet.</h3>
+    <div>
+     <p>I’m a licensed speech-language pathologist. I’ve built clinical software since 2014, run my own practice since 2016, and sold what I build: more than $65K in digital products. So I know the problem, I can build the fix, and I know what it takes to get people to actually use it.</p>
+     <ul>
+      <li>Digital health product development</li><li>Clinical AI implementation</li><li>Healthcare workflow automation</li><li>Educational technology</li><li>Therapeutic software design</li><li>Clinical product consulting</li><li>AI-assisted rapid prototyping</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+ </section>
  <section class="band" id="work">
   <div class="wrap">
    <div class="intro">
